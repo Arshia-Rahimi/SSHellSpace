@@ -1,32 +1,33 @@
+<img src="branding/logo.svg" width="88" height="88" alt="">
+
 # SSHellSpace
 
-[![CI](https://github.com/Arshia-Rahimi/SSHellSpace/actions/workflows/ci.yml/badge.svg)](https://github.com/Arshia-Rahimi/SSHellSpace/actions/workflows/ci.yml)
+A desktop SSH client for macOS, Windows, and Linux, built with Kotlin and Compose Multiplatform.
 
-A desktop SSH client for macOS, Windows and Linux, built with Kotlin and Compose Multiplatform.
+- Open SSH sessions and local shells in tabs.
+- Browse and transfer remote files over SFTP.
+- Organize connections, SSH keys, snippets, and known hosts in encrypted vaults. Import hosts from your OpenSSH config.
+- Connect through jump hosts, use your SSH agent, and forward ports.
 
-## Features
+## Get started
 
-- Tabbed terminals, both SSH and local shells
-- Encrypted vaults for connections, SSH keys, snippets and known hosts
-- Jump hosts, port forwarding (local and remote) and SSH agent support
-- An SFTP file browser for remote servers and this computer
-- Quick connect, rebindable shortcuts and custom themes
-- Signed automatic updates
+Download SSHellSpace from [GitHub Releases](https://github.com/Arshia-Rahimi/SSHellSpace/releases).
 
-## Download
-
-Get the latest build from [Releases](https://github.com/Arshia-Rahimi/SSHellSpace/releases).
-
-## Building
-
-You need JDK 17 or newer to run Gradle. The build downloads JDK 25 for itself.
+To run from source, install JDK 17 or newer. The Gradle wrapper provisions the JDK 25 toolchain.
 
 ```sh
-./gradlew run      # launch the app
-./gradlew check    # tests and detekt
+./gradlew run
 ```
 
-Package for the current OS with `./gradlew :app:packageDmg`, `:app:packageNsis` or `:app:packageAppImage`. The output goes to `app/build/compose/binaries/main`.
+On Windows, use `gradlew.bat run`.
+
+## Screenshots
+
+![Vault with saved SSH connections grouped by environment](docs/screenshots/vault.webp)
+
+![Tabbed local terminal](docs/screenshots/terminal.webp)
+
+![File browser showing a local project folder](docs/screenshots/files.webp)
 
 ## License
 
